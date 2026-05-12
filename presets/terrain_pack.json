@@ -1,0 +1,6 @@
+{
+  "id": "terrain_pack",
+  "name": "Custom Terrain & Weather",
+  "description": "Terrain and weather replacements. Search 'terrain' or 'weather' on GameBanana Dota 2 Hub (see SOURCES.md). Place files into mods/terrain_autumn, mods/weather_snow.",
+  "mods": ["terrain_autumn", "weather_snow"]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "arcana_pack",
+  "name": "Arcana Visual Pack",
+  "description": "Shadow Fiend, Juggernaut, Zeus arcana visuals. Download mods from GameBanana (see SOURCES.md) and place into mods/sf_arcana, mods/jugg_arcana, mods/zeus_arcana.",
+  "mods": ["sf_arcana", "jugg_arcana", "zeus_arcana"]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "immortal_pack",
+  "name": "Immortal Effects Pack",
+  "description": "Pudge, Invoker, Anti-Mage immortal effects. Find particle mods on GameBanana (see SOURCES.md) and put into mods/immortal_pudge, mods/immortal_invoker, mods/immortal_antimage.",
+  "mods": ["immortal_pudge", "immortal_invoker", "immortal_antimage"]
+}
